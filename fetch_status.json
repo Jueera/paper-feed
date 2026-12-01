@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T08:24:54.466247+00:00",
+  "updated_at": "2026-12-01T06:53:55.723267+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 3643,
-  "new_matches": 2,
+  "fetched_entries": 3644,
+  "new_matches": 0,
   "stored_items": 328,
   "sources": [
     {
@@ -361,7 +361,7 @@
       "url": "https://www.cell.com/chem-catalysis/inpress.rss",
       "source": "Chem Catalysis",
       "ok": true,
-      "count": 22,
+      "count": 23,
       "error": null,
       "warning": null,
       "http_status": 200,
