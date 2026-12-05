@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T07:47:15.028968+00:00",
+  "updated_at": "2026-12-05T17:14:18.892718+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 2326,
-  "new_matches": 1,
-  "stored_items": 383,
+  "fetched_entries": 2476,
+  "new_matches": 7,
+  "stored_items": 390,
   "sources": [
     {
       "url": "https://www.nature.com/nature.rss",
@@ -191,7 +191,7 @@
       "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
       "source": "Wiley: Advanced Materials: Table of Contents",
       "ok": true,
-      "count": 133,
+      "count": 193,
       "error": null,
       "warning": null,
       "http_status": 200,
@@ -241,7 +241,7 @@
       "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
       "source": "Wiley: Small: Table of Contents",
       "ok": true,
-      "count": 152,
+      "count": 242,
       "error": null,
       "warning": null,
       "http_status": 200,
