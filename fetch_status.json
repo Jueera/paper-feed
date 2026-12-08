@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07T21:56:09.511077+00:00",
+  "updated_at": "2026-12-08T10:56:32.652986+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 1840,
-  "new_matches": 3,
-  "stored_items": 394,
+  "fetched_entries": 1804,
+  "new_matches": 7,
+  "stored_items": 401,
   "sources": [
     {
       "url": "https://www.nature.com/nature.rss",
@@ -221,7 +221,7 @@
       "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
       "source": "Wiley: Angewandte Chemie International Edition: Table of Contents",
       "ok": true,
-      "count": 193,
+      "count": 157,
       "error": null,
       "warning": null,
       "http_status": 200,
