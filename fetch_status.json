@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T03:44:42.869135+00:00",
+  "updated_at": "2026-12-16T18:57:14.717437+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 2282,
-  "new_matches": 9,
-  "stored_items": 443,
+  "fetched_entries": 2364,
+  "new_matches": 6,
+  "stored_items": 449,
   "sources": [
     {
       "url": "https://www.nature.com/nature.rss",
@@ -241,7 +241,7 @@
       "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
       "source": "Wiley: Small: Table of Contents",
       "ok": true,
-      "count": 324,
+      "count": 405,
       "error": null,
       "warning": null,
       "http_status": 200,
@@ -311,7 +311,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/00219517",
       "source": "ScienceDirect Publication: Journal of Catalysis",
       "ok": true,
-      "count": 90,
+      "count": 91,
       "error": null,
       "warning": null,
       "http_status": 200,
