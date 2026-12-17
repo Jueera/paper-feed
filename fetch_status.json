@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T05:53:26.385350+00:00",
+  "updated_at": "2026-12-17T15:06:06.565636+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
   "fetched_entries": 2364,
-  "new_matches": 0,
-  "stored_items": 449,
+  "new_matches": 7,
+  "stored_items": 456,
   "sources": [
     {
       "url": "https://www.nature.com/nature.rss",
@@ -311,7 +311,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/00219517",
       "source": "ScienceDirect Publication: Journal of Catalysis",
       "ok": true,
-      "count": 91,
+      "count": 92,
       "error": null,
       "warning": null,
       "http_status": 200,
@@ -341,7 +341,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/25424351",
       "source": "ScienceDirect Publication: Joule",
       "ok": true,
-      "count": 66,
+      "count": 65,
       "error": null,
       "warning": null,
       "http_status": 200,
