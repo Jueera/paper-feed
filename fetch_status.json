@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T15:01:29.655747+00:00",
+  "updated_at": "2026-12-18T20:32:04.193814+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 2409,
-  "new_matches": 1,
+  "fetched_entries": 2412,
+  "new_matches": 0,
   "stored_items": 461,
   "sources": [
     {
@@ -331,7 +331,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/13596454",
       "source": "ScienceDirect Publication: Acta Materialia",
       "ok": true,
-      "count": 86,
+      "count": 89,
       "error": null,
       "warning": null,
       "http_status": 200,
