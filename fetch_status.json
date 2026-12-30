@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T06:29:29.094245+00:00",
+  "updated_at": "2026-12-30T16:06:34.549314+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 3315,
-  "new_matches": 0,
-  "stored_items": 515,
+  "fetched_entries": 3320,
+  "new_matches": 2,
+  "stored_items": 517,
   "sources": [
     {
       "url": "https://www.nature.com/nature.rss",
@@ -311,7 +311,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/00219517",
       "source": "ScienceDirect Publication: Journal of Catalysis",
       "ok": true,
-      "count": 44,
+      "count": 49,
       "error": null,
       "warning": null,
       "http_status": 200,
