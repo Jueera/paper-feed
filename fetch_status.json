@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T16:42:25.183643+00:00",
+  "updated_at": "2027-01-02T06:18:21.616133+00:00",
   "total_sources": 36,
   "successful_sources": 24,
   "failed_sources": 12,
-  "fetched_entries": 3402,
-  "new_matches": 8,
+  "fetched_entries": 3403,
+  "new_matches": 0,
   "stored_items": 533,
   "sources": [
     {
@@ -235,7 +235,7 @@
       "error": null,
       "warning": null,
       "http_status": 200,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
@@ -311,7 +311,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/00219517",
       "source": "ScienceDirect Publication: Journal of Catalysis",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "warning": null,
       "http_status": 200,
